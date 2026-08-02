@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+db.sqlite3
+db.sqlite3-journal
+venv/
+.venv/
+env/
+
+# Node.js / Next.js
+node_modules/
+.next/
+out/
+package-lock.json
+
+# Environment
+.env
+.env.dev
+.env.local
+.env.*.local
+
+# Media
+media/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# OS
+.DS_Store
